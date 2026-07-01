@@ -1,7 +1,7 @@
 ﻿using Linker.Domain.Common;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
-namespace Linker.Infrastructure.Database.Config;
+namespace Linker.Infrastructure.Database.Config.ConfigExtensions;
 
 internal static class AuditConfigurationExtensions
 {

@@ -1,4 +1,5 @@
 ﻿using Linker.Domain.Entity;
+using Linker.Infrastructure.Database.Config.ConfigExtensions;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 
