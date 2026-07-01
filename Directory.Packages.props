@@ -5,7 +5,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <!-- Pomelo version - must be latest stable. This adds a constraint on the EF core pachages-->
+    <!-- Pomelo version - must be latest stable. This adds a constraint on the EF core packages -->
     <PackageVersion Include="Pomelo.EntityFrameworkCore.MySql" Version="9.0.0" />
 
     <!-- EF Core All four MUST share the same 9.0.x version to stay up-to-date with Pomelo -->
