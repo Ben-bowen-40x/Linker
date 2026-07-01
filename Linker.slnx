@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/info/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="Linker.Application/Linker.Application.csproj" />
+    <Project Path="Linker.Connection/Linker.Connection.csproj" />
+    <Project Path="Linker.Domain/Linker.Domain.csproj" />
+    <Project Path="Linker.Infrastructure.MySql/Linker.Infrastructure.MySql.csproj" />
+    <Project Path="Linker.Infrastructure.Sqlite/Linker.Infrastructure.Sqlite.csproj" />
+    <Project Path="Linker.Infrastructure/Linker.Infrastructure.csproj" />
+    <Project Path="Linker.Maui/Linker.Maui.csproj" />
+    <Project Path="Linker.Orchestration/Linker.Orchestration.csproj" />
+  </Folder>
+</Solution>
