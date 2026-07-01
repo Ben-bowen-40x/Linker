@@ -1,0 +1,58 @@
+#b
+bin/
+
+#i
+.info*
+
+#o
+obj/
+
+#v
+.vs
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/extensions.json
+
+# maui platform build artifacts
+*.binlog
+*.dbmdl
+*.jfm
+
+# maui generated/resource cache
+Resources/**/*.g.cs
+Resources/**/*.g.i.cs
+
+# android
+*.apk
+*.aab
+*.ap_
+*.dex
+android/bin/
+android/obj/
+local.properties
+
+# ios
+*.ipa
+*.dSYM
+*.dSYM.zip
+ios/bin/
+ios/obj/
+
+# windows (msix packaging)
+AppPackages/
+BundleArtifacts/
+*.msix
+*.msixupload
+*.appxupload
+*.appxsym
+
+# macos/maccatalyst
+*.app
+
+#signing
+*.keystore
+*.jks
+*.mobileprovision
+*.p12
